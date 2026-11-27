@@ -1,4 +1,4 @@
-# Skolearbeid
+#  Active Directory
 Oppgave 1-•	Organisasjonen i Active Directory
 Steg.1 – Rask helsesjekk av eksisterende domene-
 •	PÅ DC01 kjører  jeg ipconfig as an administrator
